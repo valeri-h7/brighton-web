@@ -1,5 +1,5 @@
 import React from 'react';
-import Header from '../../components/header/Header';
+import Header from '../../components/Header/Header';
 import Hero from '../../components/Hero/Hero';
 import Levels from '../../components/Levels/Levels';
 import History from '../../components/History/History';
