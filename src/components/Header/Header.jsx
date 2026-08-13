@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 
 import logo from "../../assets/images/logo-br.png";
 
-import "./Header.css";
+import "./header.css";
 
 export default function Header() {
 
