@@ -1,0 +1,126 @@
+
+.footer{
+    width:100%;
+    background:var(--navy);
+    color:var(--white);
+}
+
+.footer-content{
+    width:80%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:35px 0;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.footer-logo img{
+    width:65px;
+}
+
+.footer-info{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+.footer-info p{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:15px;
+}
+
+.footer-info i{
+    color:var(--gold);
+}
+
+.footer-links{
+    display:flex;
+    gap:25px;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:var(--white);
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:var(--gold);
+}
+
+.footer-copy{
+    border-top:1px solid var(--gold);
+    text-align:center;
+    padding:15px 0;
+    font-size:14px;
+}
+
+@media (max-width:992px){
+
+    .footer-content{
+        width:90%;
+        justify-content:center;
+        text-align:center;
+        gap:30px;
+    }
+
+    .footer-info{
+        align-items:center;
+    }
+
+    .footer-links{
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:18px;
+    }
+
+}
+
+
+/* ==========================
+        CELULAR
+========================== */
+
+@media (max-width:768px){
+
+    .footer-content{
+        flex-direction:column;
+        padding:30px 0;
+        gap:25px;
+    }
+
+    .footer-logo img{
+        width:55px;
+    }
+
+    .footer-info p{
+        justify-content:center;
+        font-size:14px;
+    }
+
+    .footer-links{
+        display:grid;
+        grid-template-columns:repeat(2, auto);
+        gap:12px 40px;
+        justify-content:center;
+        text-align:center;
+    }
+
+    .footer-copy{
+        font-size:13px;
+        padding:15px;
+    }
+
+}

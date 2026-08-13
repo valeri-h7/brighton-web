@@ -1,0 +1,38 @@
+.partners{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding: 3rem 0;
+}
+
+.partners h2{
+    font-size:40px;
+    padding: 30px 0;
+    color:var(--navy);
+    font-family:var(--font-title);
+    text-align:center;
+}
+
+.partners-content{
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content:space-evenly;
+    gap:120px;
+    flex-wrap:wrap;
+}
+
+.partners-logo{
+    align-items: center;
+    padding: 30px;
+}
+
+.partners-content a{
+    width:300px;
+    height:150px;
+}
+
+.partners-content a:hover{
+    transform:translateY(-8px);
+}
+

@@ -1,0 +1,169 @@
+
+
+.ingreso{
+    display:flex;
+    justify-content:center;
+    padding:40px 0 80px;
+}
+
+.ingreso-container{
+    width:80%;
+    max-width:1200px;
+    
+     
+}
+
+
+
+.ingreso-container h2{
+    font-family:var(--font-title);
+    font-size:50px;
+    color:var(--navy);
+    margin:50px 0 10px;
+}
+
+.ingreso-container h2::after{
+    content:"";
+    display:block;
+    width:70px;
+    height:4px;
+    background:var(--gold);
+    margin-top:14px;
+}
+
+.ingreso-subtitle{
+    font-size:22px;
+    color:var(--text);
+    margin-bottom:50px;
+}
+
+
+
+.ingreso-card-jardin{
+    border-radius:12px;
+    padding:45px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.ingreso-card h3{
+    font-family:var(--font-title);
+    font-size:30px;
+    color:var(--navy);
+    margin-bottom:40px;
+    text-align:center;
+}
+
+
+
+
+.ingreso-info{
+    display:flex;
+    gap:40px;
+}
+
+.ingreso-block{
+    flex:1;
+    background:var(--white);
+    border-left:5px solid var(--gold);
+    border-radius:10px;
+    padding:30px;
+}
+
+.ingreso-block h4{
+    font-size:22px;
+    color:var(--navy);
+    margin-bottom:20px;
+    font-family:var(--font-title);
+}
+
+.ingreso-block ul{
+    list-style:none;
+
+}
+
+.ingreso-block li{
+    position:relative;
+    padding-left:22px;
+    margin-bottom:15px;
+    line-height:1.8;
+    color:var(--text);
+
+}
+
+.ingreso-block li::before{
+    content:"✓";
+    position:absolute;
+    left:0;
+    color:var(--gold);
+    font-weight:bold;
+}
+
+
+
+
+
+@media(max-width:992px){
+    .ingreso-container{
+        width:90%;
+    }
+
+    .ingreso-info{
+        flex-direction:column;
+
+    }
+
+    .ingreso-container h2{
+        font-size:40px;
+
+    }
+
+}
+
+
+
+@media(max-width:768px){
+
+    .ingreso{
+        padding:25px 0 50px;
+    }
+
+    .ingreso-container{
+        width:92%;
+    }
+
+    .ingreso-container h2{
+        font-size:32px;
+        text-align:center;
+    }
+
+    .ingreso-container h2::after{
+        margin:14px auto 0;
+    }
+
+    .ingreso-subtitle{
+        text-align:center;
+        font-size:18px;
+    }
+
+    .ingreso-card{
+        padding:25px;
+    }
+
+    .ingreso-card h3{
+        font-size:24px;
+        margin-bottom:30px;
+    }
+
+    .ingreso-block{
+        padding:20px;
+    }
+
+    .ingreso-block h4{
+        font-size:20px;
+    }
+
+    .ingreso-block li{
+        font-size:16px;
+    }
+
+}

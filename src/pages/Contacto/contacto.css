@@ -1,0 +1,121 @@
+.contacto {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0 80px;
+
+}
+
+.contacto-container {
+    width: 80%;
+    max-width: 1200px;  
+}
+
+.contacto-container h2 {
+    font-family: var(--font-title);
+    font-size: 50px;
+    color: var(--navy);
+    margin-bottom: 50px;
+}
+
+.contacto-container h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: var(--gold);
+    margin-top: 14px;
+}
+
+
+.contacto-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;    
+}
+
+
+.contacto-item {
+    flex: 1 1 calc(50% - 40px); 
+    min-width: 250px; 
+    margin-bottom: 20px;
+}
+
+.contacto-item h3 {
+    font-family: var(--font-title);
+    color: var(--navy);
+    font-size: 26px;
+    margin-top: 0; 
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+}
+
+
+.contacto-item p {
+    color: var(--text);
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0 0 15px 0;
+}
+
+
+.contacto-item a {
+    display: inline-flex; 
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    color: var(--text);
+    line-height: 1.6;
+    text-decoration: none;
+    margin-bottom: 15px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contacto-item i {
+    color: var(--navy); 
+    font-size: 20px;
+}
+
+
+.contacto-item .direccion-link {
+    color: var(--text);
+}
+
+
+.contacto-item a:hover {
+    color: var(--gold);
+    transform: translateX(6px); 
+}
+
+
+@media (max-width: 768px) {
+    .contacto {
+        padding: 50px 0 60px;
+    }
+
+    .contacto-container {
+        width: 90%; 
+    }
+
+    .contacto-container h2 {
+        font-size: 38px; 
+        margin-bottom: 35px;
+    }
+
+    .contacto-info {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contacto-item {
+        flex: 1 1 100%;
+        margin-bottom: 0;
+    }
+    
+    .contacto-item h3 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+}
+

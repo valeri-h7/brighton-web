@@ -1,0 +1,282 @@
+{
+  "menu": {
+    "principal": "Principal",
+    "colegio": "El Colegio",
+    "historia": "Historia",
+    "bilinguismo": "Bilingüismo y Trilingüismo",
+    "niveles": "Niveles",
+    "ingreso": "Ingreso",
+    "jardin": "Jardín",
+    "primario": "Primario",
+    "secundario": "Secundario",
+    "uniforme": "Uniforme",
+    "contacto": "Contacto"
+
+  },
+
+  "historia": {
+  "titulo": "HISTORIA DEL COLEGIO BRIGHTON",
+  "parrafo1": "El Colegio Inglés Brighton fue fundado el 6 de Agosto del año 1961 por dos vecinos de Villa Raffo, Sáenz Peña: Don Pacífico Fernando Peroni y Doña Margarita Galletti de Peroni.",
+  "parrafo2": "La creación del Colegio, según las palabras de sus fundadores, se basó en un sueño en que 'cuando niños sentimos predilección hacia determinado ideal de lo que quisiéramos ser cuando mayores. Para nosotros, el Colegio es la concreción de aquellos sueños'.",
+  "parrafo3": "Es una Institución dedicada a la educación con alta calidad educativa y por sobre todo con amor y dedicación.",
+  "parrafo4": "El Colegio Inglés Brighton posee Nivel Inicial con idioma inglés, es el único Colegio bilingüe doble escolaridad de la zona (Castellano- Inglés) en el nivel Primario, y también el único Colegio con tres idiomas -doble escolaridad- de la zona en el Nivel Secundario (Castellano- Inglés- Portugués), reconocidos y aprobados como tales por la Dirección General de Cultura y Educación de la Provincia de Buenos Aires.",
+  "parrafo5": "El Colegio contiene un ideario que abarca a la escuela, a los alumnos, a los docentes, a las familias, y a la comunidad toda, canalizado a través de objetivos específicos y actividades que le imprimen una característica especial a ambos proyectos: Bilingüe y Trilingüe y que por ello le ha permitido ganar una respuesta permanente y creciente por parte de la comunidad donde está inserto.",
+  "parrafo6": "Su nombre surgió de la bellísima ciudad de Brighton, situada en el Condado de Sussex, Inglaterra, que aparte de sus maravillas naturales es considerada como elevado centro de arte y educación.",
+  "parrafo7": "El escudo de la escuela representa un animal mitológico: un dragón flamígero, de origen greco- romano y representa las fuerzas vitales y el guardián de las fuentes y tesoros espirituales de 'El Saber'.",
+  "sustitulo": "La obra de sus fundadores se ha perpetuado en el tiempo como testigo mudo y viviente de sus sueños"
+},
+
+"hero": {
+  "slides": [
+    {
+      "title": "COLEGIO",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "Cuando niños sentimos predilección hacia determinado ideal de lo que quisiéramos ser cuando mayores. Para nosotros, el Colegio es la concreción de aquellos sueños."
+    },
+    {
+      "title": "COLEGIO",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "Es una Institución dedicada a la educación con alta calidad educativa y por sobre todo con amor y dedicación."
+    },
+    {
+      "title": "COLEGIO",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "Su nombre surgió de la bellísima ciudad de Brighton, Inglaterra, que aparte de sus maravillas naturales es considerada como elevado centro de arte y educación."
+    },
+    {
+      "title": "COLEGIO",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "Creemos en la comunicación permanente y el diálogo que nos acerca a la familia."
+    },
+    {
+      "title": "COLEGIO",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "El escudo de la escuela representa un animal mitológico: un dragón flamígero, guardián de las fuentes y tesoros espirituales de El Saber."
+    }
+  ]
+},
+"levels":{
+  "sustitulo1": "Nivel inicial",
+  "parrafo1": "Aprendizaje de inglés, turnos mañana y tarde, y opción de doble escolaridad.",
+  "sustitulo2": "Nivel Primario",
+  "parrafo2": "Formación bilingüe con doble escolaridad. Foco en el desarrollo académico, pensamiento crítico y valores.",
+  "sustitulo3": "Nivel Secundario",
+  "parrafo3": "Educación bilingüe y trilingüe en últimos años. Doble escolaridad con orientación en Economía y Administración.",
+  "frase": "Mas informacion"
+},
+
+"history": {
+  "titulo": "COLEGIO BRIGHTON",
+  "parrafo1": "Con más de 60 años en la enseñanza, desde 1961 y a través de todos estos años el Colegio Inglés Brighton ha transitado un camino de continuo crecimiento en la formación integral de los alumnos.",
+  "parrafo2": "Como equipo directivo trabajamos en una continua búsqueda de la excelencia académica creando un clima de contención y convivencia armónica facilitando la tarea educativa.Contamos con un nivel de docentes comprometidos que se perfecciona y adapta a los dinámicos cambios de estos tiempos.",
+  "parrafo3": "Creemoss en la comunicación permanente y el diálogo que nos acerca a la familia. Por ello una vez más les decimos que las puertas del colegio permanecen abiertas para todos aquellos que deseen ser copartícipes en la ardua tarea de la educación.",
+  "sustitulo1": "Blog Nivel Inicial y Primaria",
+  "sustitulo2": "Blog Nivel Secundario",
+  "sustitulo3": "Galeria",
+  "parrafo4": "Eventos y vida institucional."
+
+},
+"partners":{
+  "titulo": "CONVENIOS CON UNIVERSIDADES"
+},
+"bilinguismo": {
+  "titulo": "BILINGÜISMO Y TRILINGÜISMO",
+  "parrafo1": "Desde hace más de 50 años, nuestra Institución brinda a sus alumnos la enseñanza del idioma inglés mediante un proyecto que comienza en el Nivel Inicial, continúa durante toda la Educación Primaria y culmina en el Nivel Secundario.",
+  "parrafo2": "En los tres últimos años del Nivel Secundario se incorpora además la enseñanza del portugués, conformando un proyecto de educación trilingüe en doble escolaridad obligatoria, aprobado por la DIPREGEP.",
+  "parrafo3": "Esta especialidad en la enseñanza del idioma inglés y del portugués permite integrar calidad educativa y responder a las necesidades de una comunidad inserta en un mundo moderno, donde el dominio de varios idiomas amplía las oportunidades de comunicación en ámbitos sociales, económicos, técnicos, educativos y científicos.",
+  "parrafo4": "Estas exigencias sólo pueden cumplirse con un equipo docente altamente capacitado, con experiencia, compromiso y permanente formación profesional.",
+  "parrafo5": "El proyecto trilingüe utiliza metodologías modernas de enseñanza que permiten desarrollar las competencias lingüísticas de los alumnos de manera integrada, favoreciendo el pensamiento crítico, la comunicación y la autonomía.",
+  "parrafo6": "El aprendizaje de ambas lenguas extranjeras fortalece también el dominio de la lengua materna, facilita el acceso a nuevas culturas y contribuye a una formación integral como persona.",
+  "parrafo7": "La capacidad de desenvolverse en distintos códigos lingüísticos favorece la reorganización del pensamiento, la creatividad, la flexibilidad cognitiva y el desarrollo de competencias comunicativas cada vez más complejas.",
+  "parrafo8": "El alumno no sólo reproduce estructuras lingüísticas correctas, sino que aprende a producir mensajes propios, trabajar colaborativamente, desarrollar proyectos y comunicarse en diferentes contextos culturales y tecnológicos.",
+  "parrafo9": "Para desarrollar el trilingüismo, la interacción entre docentes y estudiantes resulta fundamental, favoreciendo el aprendizaje significativo y el desarrollo de las capacidades cognitivas.",
+  "parrafo10": "Desde la teoría de Vigotsky, el aprendizaje de una segunda y tercera lengua potencia el desarrollo intelectual, permitiendo que el alumno construya nuevos conocimientos de manera progresiva.",
+  "parrafo11": "Los contenidos se desarrollan de forma gradual y espiralada durante todos los niveles educativos, aumentando progresivamente su complejidad hasta finalizar el Nivel Secundario.",
+  "parrafo12": "Todo este proceso educativo se encuentra acompañado por valores fundamentales como la autodisciplina, la responsabilidad, el respeto, la libertad y el crecimiento integral de cada estudiante."
+},
+"niveles": {
+  "titulo": "OFERTA EDUCATIVA",
+  "sustitulo1": "NIVELES DE ENSEÑANZA",
+  "sustitulo2": "COLEGIO INGLÉS BRIGHTON",
+  "parrafo1": "INSTITUTO BRIGHTON",
+  "frase": "INCORPORADO | DIPREGEP 571-4943",
+
+  "inicial": {
+    "titulo": "Nivel Inicial",
+    "subtitulo1": "Jardín",
+    "parrafo1": "Turno mañana y tarde",
+    "parrafo2": "Doble turno (opcional)",
+    "subtitulo2": "Preescolar",
+    "parrafo3": "Bilingüe",
+    "parrafo4": "Doble escolaridad"
+  },
+
+  "primaria": {
+    "titulo": "Educación Primaria",
+    "subtitulo": "1° a 6° año",
+    "parrafo1": "Bilingüe",
+    "parrafo2": "Castellano - Inglés",
+    "parrafo3": "Doble escolaridad"
+  },
+
+  "secundaria1": {
+    "titulo": "Educación Secundaria",
+    "subtitulo": "1° a 3° año",
+    "parrafo1": "Bilingüe",
+    "parrafo2": "Castellano - Inglés",
+    "parrafo3": "Doble escolaridad"
+  },
+
+  "secundaria2": {
+    "titulo": "Educación Secundaria",
+    "subtitulo": "4° a 6° año",
+    "parrafo1": "Trilingüe",
+    "parrafo2": "Castellano - Inglés - Portugués",
+    "parrafo3": "Doble escolaridad",
+    "parrafo4": "Bachiller en Economía y Administración"
+  }
+},
+
+"ingresoInicial": {
+  "titulo": "INGRESO NIVEL INICIAL",
+  "subtitulo": "Educación Inicial",
+  "desde": "Desde los",
+  "edad": "3 años de edad",
+
+  "documentacion": "Documentación para el ingreso a Educación Nivel Inicial",
+  "nivel": "(Jardín y Preescolar)",
+
+  "inscripcion": "Al momento de la inscripción",
+  "inicio": "Al inicio del ciclo lectivo",
+
+  "lista1": {
+    "item1": "Solicitud de inscripción.",
+    "item2": "Constancia de alumno regular.",
+    "item3": "Libre deuda.",
+    "item4": "Fotocopia de D.N.I. (1ª y 2ª hoja).",
+    "item5": "Fotocopia de Partida de Nacimiento.",
+    "item6": "Fotocopia de Libreta Sanitaria o de Vacunas Obligatorias.",
+    "item7": "Pase."
+  },
+
+  "lista2": {
+    "item1": "Cédula escolar.",
+    "item2": "Ficha de salud.",
+    "item3": "Certificado de aptitud física expedido por médico matriculado para realizar Educación Física.",
+    "item4": "Certificado de salud bucodental.",
+    "item5": "Autorización para realizar Educación Física."
+  }
+},
+"ingresoPrimario": {
+  "titulo": "INGRESO NIVEL PRIMARIO",
+  "subtitulo": "Educación Primaria",
+
+  "documentacion": "Documentación para el ingreso a Educación Primaria",
+
+  "inscripcion": "Al momento de la inscripción",
+  "inicio": "Al inicio del ciclo lectivo",
+
+  "lista1": {
+    "item1": "Solicitud de inscripción.",
+    "item2": "Constancia de alumno regular.",
+    "item3": "Libre deuda.",
+    "item4": "Fotocopia de D.N.I. (1ª y 2ª hoja).",
+    "item5": "Fotocopia de Partida de Nacimiento.",
+    "item6": "Fotocopia de vacunas obligatorias.",
+    "item7": "Boletín de calificaciones del año anterior.",
+    "item8": "Pase."
+  },
+
+  "lista2": {
+    "item1": "Cédula escolar.",
+    "item2": "Ficha de salud.",
+    "item3": "Certificado de aptitud física expedido por médico matriculado para realizar Educación Física.",
+    "item4": "Certificado de salud bucodental.",
+    "item5": "Autorización para realizar Educación Física."
+  }
+},
+"ingresoSecundario": {
+  "titulo": "INGRESO NIVEL SECUNDARIO",
+  "subtitulo": "Educación Secundaria",
+
+  "documentacion": "Documentación para el ingreso a Educación Secundaria",
+
+  "inscripcion": "Al momento de la inscripción",
+  "inicio": "Al inicio del ciclo lectivo",
+
+  "lista1": {
+    "item1": "Solicitud de inscripción.",
+    "item2": "Constancia de alumno regular.",
+    "item3": "Solicitud de pase.",
+    "item4": "Libre deuda.",
+    "item5": "Fotocopia de D.N.I. (1ª y 2ª hoja).",
+    "item6": "Fotocopia de Partida de Nacimiento.",
+    "item7": "Fotocopia de vacunas obligatorias.",
+    "item8": "Boletín de calificaciones del año anterior.",
+    "item9": "Certificado de 6º Año (Educación Primaria - Provincia de Buenos Aires) o de 7º Año (Educación Primaria - Ciudad Autónoma de Buenos Aires).",
+    "item10": "Constancia de certificado analítico parcial en trámite.",
+    "item11": "Pase."
+  },
+
+  "lista2": {
+    "item1": "Cédula escolar.",
+    "item2": "Ficha de salud.",
+    "item3": "Certificado de aptitud física expedido por médico matriculado para realizar Educación Física.",
+    "item4": "Certificado de salud bucodental.",
+    "item5": "Autorización para realizar Educación Física.",
+    "item6": "Autorización para retirarse los días de lluvia de las clases de Educación Física."
+  }
+},
+"uniforme": {
+  "titulo": "UNIFORME REGLAMENTARIO",
+  "subtitulo": "Para Nivel Inicial, Primario y Secundario",
+
+  "mujeres": {
+    "titulo": "Mujeres",
+    "item1": "Chomba manga corta con escudo.",
+    "item2": "Chomba manga larga con escudo.",
+    "item3": "Equipo deportivo (campera con estampa y bordado, pantalón con vivos).",
+    "item4": "Pullover azul escote en V (con vivos y escudo).",
+    "item5": "Pollera pantalón deportiva (con vivos y escudo).",
+    "item6": "Campera lisa azul (polar o impermeable).",
+    "item7": "Medias blancas.",
+    "item8": "Zapatillas negras o blancas.",
+    "item9": "Bufanda azul."
+  },
+
+  "varones": {
+    "titulo": "Varones",
+    "item1": "Chomba manga corta con escudo.",
+    "item2": "Chomba manga larga con escudo.",
+    "item3": "Equipo deportivo (campera con estampa y bordado, pantalón con vivos).",
+    "item4": "Pullover azul escote en V (con vivos y escudo).",
+    "item5": "Bermuda deportiva (con vivos y escudo).",
+    "item6": "Campera lisa azul (polar o impermeable).",
+    "item7": "Medias blancas.",
+    "item8": "Zapatillas negras."
+  }
+},
+"contacto": {
+  "titulo": "CONTACTO",
+  "sustitulo1": "Dirección",
+  "sustitulo2": "Teléfono",
+  "sustitulo3": "Mail Nivel Inicial y Primario",
+  "sustitulo4": "Mail Nivel Secundario"
+},
+"galeria": {
+"titulo": "GALERÍA",
+"descripcion": "Conocé algunos momentos de la vida institucional del Colegio Brighton."
+}
+
+}
+

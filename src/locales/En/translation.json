@@ -1,0 +1,277 @@
+{
+  "menu": {
+    "principal": "Home",
+    "colegio": "The School",
+    "historia": "History",
+    "bilinguismo": "Bilingualism & Trilingualism",
+    "niveles": "Levels",
+    "ingreso": "Admission",
+    "jardin": "Kindergarten",
+    "primario": "Primary",
+    "secundario": "Secondary",
+    "uniforme": "Uniform",
+    "contacto": "Contact"
+  },
+
+  "historia": {
+    "titulo": "HISTORY OF BRIGHTON COLLEGE",
+    "parrafo1": "Brighton English College was founded on August 6, 1961, by two neighbors from Villa Raffo, Sáenz Peña: Mr. Pacífico Fernando Peroni and Mrs. Margarita Galletti de Peroni.",
+    "parrafo2": "According to its founders, the school was born from a dream: 'As children, we were inspired by the ideals of what we wished to become as adults. For us, this school is the realization of those dreams.'","parrafo3": "Our institution is dedicated to providing high-quality education, always guided by commitment, care, and a genuine passion for teaching.",
+    "parrafo4": "Brighton English College offers Kindergarten with English language instruction and is the only bilingual school in the area with full-day education (Spanish–English) at the Primary level. At the Secondary level, it is also the only school in the area to provide a trilingual full-day program (Spanish–English–Portuguese), officially recognized and approved by the Provincial Directorate of Private Education (DIPREGEP).",
+    "parrafo5": "The school is guided by an educational philosophy that embraces students, teachers, families, and the entire community. Through clearly defined goals and meaningful educational activities, it has developed a distinctive bilingual and trilingual program that has earned the trust and continued support of the community it serves.",
+    "parrafo6": "The school's name was inspired by the beautiful city of Brighton, located in the county of Sussex, England, renowned not only for its natural beauty but also as an important center of art and education.",
+    "parrafo7": "The school crest features a mythical dragon of Greco-Roman origin, symbolizing vitality and serving as the guardian of the spiritual treasures and enduring pursuit of knowledge.",
+    "subtitulo": "The work of its founders lives on through time as a lasting testament to their dreams."
+  },
+
+  "hero": {
+  "slides": [
+    {
+      "title": "SCHOOL",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "As children, we dreamed of what we wanted to become as adults. For us, Brighton College is the realization of those dreams."
+    },
+    {
+      "title": "SCHOOL",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "Our institution is committed to providing high-quality education with dedication, care, and a genuine passion for teaching."
+    },
+    {
+      "title": "SCHOOL",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "The school's name was inspired by the beautiful city of Brighton, England, renowned for its natural beauty and its rich tradition in art and education."
+    },
+    {
+      "title": "SCHOOL",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "We believe in constant communication and dialogue, strengthening the bond between the school and every family."
+    },
+    {
+      "title": "SCHOOL",
+      "school": "BRIGHTON",
+      "description": "",
+      "cardTitle": "",
+      "cardText": "The school crest features a mythical dragon, symbolizing the guardian of knowledge and spiritual treasures."
+    }
+  ]
+},
+"levels": {
+  "sustitulo1": "Kindergarten",
+  "parrafo1": "English language learning from an early age, with morning and afternoon schedules and an optional full-day program.",
+  "sustitulo2": "Primary School",
+  "parrafo2": "Bilingual education with a full-day schedule, focused on academic excellence, critical thinking, and strong values.",
+  "sustitulo3": "Secondary School",
+  "parrafo3": "Bilingual education, expanding to a trilingual program in the final years. Full-day schedule with a specialization in Economics and Business Administration.",
+  "frase": "Learn More"
+},
+"history": {
+  "titulo": "BRIGHTON COLLEGE",
+  "parrafo1": "With more than 60 years of educational experience, Brighton English College has been committed to the comprehensive development of its students since its foundation in 1961.",
+  "parrafo2": "As a leadership team, we continuously strive for academic excellence while fostering a supportive and harmonious environment that enhances the educational experience. Our dedicated teaching staff is constantly updating and adapting to the challenges of an ever-changing world.",
+  "parrafo3": "We believe in open communication and continuous dialogue with families. For this reason, our doors are always open to everyone who wishes to take part in the important task of educating future generations.",
+  "sustitulo1": "Kindergarten & Primary Blog",
+  "sustitulo2": "Secondary School Blog",
+  "sustitulo3": "Gallery",
+  "parrafo4": "Events and school life."
+},
+
+"partners": {
+  "titulo": "UNIVERSITY PARTNERSHIPS"
+},
+
+"bilinguismo": {
+  "titulo": "BILINGUAL Y TRILINGUAL EDUCATION",
+  "parrafo1": "For more than 50 years, our institution has provided English language education through a program that begins in Kindergarten, continues throughout Primary School, and concludes in Secondary School.",
+  "parrafo2": "During the final three years of Secondary School, Portuguese is introduced, creating a trilingual full-day educational program officially approved by DIPREGEP.",
+  "parrafo3": "This specialization in English and Portuguese integrates academic excellence while meeting the needs of a modern society, where multilingual communication opens opportunities in social, economic, technical, educational, and scientific fields.",
+  "parrafo4": "These goals can only be achieved through a highly qualified teaching staff with extensive experience, commitment, and continuous professional development.",
+  "parrafo5": "Our trilingual program applies modern teaching methodologies that help students develop their language skills in an integrated way while encouraging critical thinking, communication, and independence.",
+  "parrafo6": "Learning both foreign languages also strengthens students' command of their native language, broadens access to different cultures, and contributes to their overall personal development.",
+  "parrafo7": "The ability to communicate through different linguistic systems enhances cognitive flexibility, creativity, critical thinking, and increasingly advanced communication skills.",
+  "parrafo8": "Students not only master correct linguistic structures but also learn to express original ideas, collaborate with others, develop projects, and communicate effectively in diverse cultural and technological environments.",
+  "parrafo9": "The development of trilingual education relies on meaningful interaction between teachers and students, promoting significant learning and the growth of cognitive abilities.",
+  "parrafo10": "According to Vygotsky's theory, learning a second and third language enhances intellectual development, enabling students to build new knowledge progressively.",
+  "parrafo11": "The curriculum is developed gradually throughout every educational stage, following a spiral approach in which concepts become increasingly complex until the completion of Secondary School.",
+  "parrafo12": "This entire educational process is supported by essential values such as self-discipline, responsibility, respect, freedom, and the holistic development of every student."
+},
+"niveles": {
+  "titulo": "ACADEMIC PROGRAMS",
+  "sustitulo1": "EDUCATIONAL LEVELS",
+  "sustitulo2": "BRIGHTON ENGLISH COLLEGE ",
+  "parrafo1": "BRIGHTON INSTITUTE",
+  "frase": "OFFICIALLY RECOGNIZED | DIPREGEP 571-4943",
+
+  "inicial": {
+    "titulo": "Kindergarten",
+    "subtitulo1": "Nursery",
+    "parrafo1": "Morning and afternoon sessions",
+    "parrafo2": "Optional full-day program",
+    "subtitulo2": "Preschool",
+    "parrafo3": "Bilingual",
+    "parrafo4": "Full-day education"
+  },
+
+  "primaria": {
+    "titulo": "Primary School",
+    "subtitulo": "Grades 1 to 6",
+    "parrafo1": "Bilingual",
+    "parrafo2": "Spanish - English",
+    "parrafo3": "Full-day education"
+  },
+
+  "secundaria1": {
+    "titulo": "Secondary School",
+    "subtitulo": "Years 1 to 3",
+    "parrafo1": "Bilingual",
+    "parrafo2": "Spanish - English",
+    "parrafo3": "Full-day education"
+  },
+
+  "secundaria2": {
+    "titulo": "Secondary School",
+    "subtitulo": "Years 4 to 6",
+    "parrafo1": "Trilingual",
+    "parrafo2": "Spanish - English - Portuguese",
+    "parrafo3": "Full-day education",
+    "parrafo4": "Economics and Business Administration Program"
+  }
+},
+"ingresoInicial": {
+  "titulo": "KINDERGARTEN ADMISSION",
+  "subtitulo": "Early Childhood Education",
+  "desde": "From",
+  "edad": "3 years of age",
+
+  "documentacion": "REQUIRED DOCUMENTATION FOR ADMISSION TO",
+  "nivel": "KINDERGARTEN AND PRESCHOOL",
+
+  "inscripcion": "At the time of enrollment",
+  "inicio": "At the beginning of the school year",
+
+  "lista1": {
+    "item1": "Enrollment application.",
+    "item2": "Certificate of current enrollment.",
+    "item3": "Proof of no outstanding fees.",
+    "item4": "Photocopy of National ID (front and back).",
+    "item5": "Photocopy of Birth Certificate.",
+    "item6": "Photocopy of Health or Mandatory Vaccination Record.",
+    "item7": "Transfer certificate."
+  },
+
+  "lista2": {
+    "item1": "School record.",
+    "item2": "Health form.",
+    "item3": "Medical certificate authorizing participation in Physical Education.",
+    "item4": "Dental health certificate.",
+    "item5": "Authorization to participate in Physical Education."
+  }
+},
+"ingresoPrimario": {
+  "titulo": "PRIMARY SCHOOL ADMISSION",
+  "subtitulo": "Primary Education",
+
+  "documentacion": "REQUIRED DOCUMENTATION FOR PRIMARY SCHOOL ADMISSION",
+
+  "inscripcion": "At the time of enrollment",
+  "inicio": "At the beginning of the school year",
+
+  "lista1": {
+    "item1": "Enrollment application.",
+    "item2": "Certificate of current enrollment.",
+    "item3": "Proof of no outstanding fees.",
+    "item4": "Photocopy of National ID (front and back).",
+    "item5": "Photocopy of Birth Certificate.",
+    "item6": "Photocopy of mandatory vaccination record.",
+    "item7": "Previous year's report card.",
+    "item8": "Transfer certificate."
+  },
+
+  "lista2": {
+    "item1": "School record.",
+    "item2": "Health form.",
+    "item3": "Medical certificate authorizing participation in Physical Education.",
+    "item4": "Dental health certificate.",
+    "item5": "Authorization to participate in Physical Education."
+  }
+},
+"ingresoSecundario": {
+  "titulo": "SECONDARY SCHOOL ADMISSION",
+  "subtitulo": "Secondary Education",
+
+  "documentacion": "REQUIRED DOCUMENTATION FOR SECONDARY SCHOOL ADMISSION",
+
+  "inscripcion": "At the time of enrollment",
+  "inicio": "At the beginning of the school year",
+
+  "lista1": {
+    "item1": "Enrollment application.",
+    "item2": "Certificate of current enrollment.",
+    "item3": "Transfer request.",
+    "item4": "Proof of no outstanding fees.",
+    "item5": "Photocopy of National ID (front and back).",
+    "item6": "Photocopy of Birth Certificate.",
+    "item7": "Photocopy of mandatory vaccination record.",
+    "item8": "Previous year's report card.",
+    "item9": "Certificate of completion of 6th Grade (Primary Education - Province of Buenos Aires) or 7th Grade (Primary Education - Autonomous City of Buenos Aires).",
+    "item10": "Proof that the partial academic transcript is being processed.",
+    "item11": "Transfer certificate."
+  },
+
+  "lista2": {
+    "item1": "School record.",
+    "item2": "Health form.",
+    "item3": "Medical certificate authorizing participation in Physical Education.",
+    "item4": "Dental health certificate.",
+    "item5": "Authorization to participate in Physical Education.",
+    "item6": "Authorization to leave on rainy days after Physical Education classes."
+  }
+},
+"uniforme": {
+  "titulo": "SCHOOL UNIFORM",
+  "subtitulo": "For Kindergarten, Primary and Secondary School",
+
+  "mujeres": {
+    "titulo": "Girls",
+    "item1": "Short-sleeved polo shirt with school crest.",
+    "item2": "Long-sleeved polo shirt with school crest.",
+    "item3": "Sports uniform (jacket with print and embroidery, matching pants).",
+    "item4": "Blue V-neck sweater with trim and school crest.",
+    "item5": "Sports skirt-shorts with trim and school crest.",
+    "item6": "Plain blue jacket (fleece or waterproof).",
+    "item7": "White socks.",
+    "item8": "Black or white sneakers.",
+    "item9": "Blue scarf."
+  },
+
+  "varones": {
+    "titulo": "Boys",
+    "item1": "Short-sleeved polo shirt with school crest.",
+    "item2": "Long-sleeved polo shirt with school crest.",
+    "item3": "Sports uniform (jacket with print and embroidery, matching pants).",
+    "item4": "Blue V-neck sweater with trim and school crest.",
+    "item5": "Sports shorts with trim and school crest.",
+    "item6": "Plain blue jacket (fleece or waterproof).",
+    "item7": "White socks.",
+    "item8": "Black sneakers."
+  }
+},
+"contacto": {
+  "titulo": "CONTACT",
+  "sustitulo1": "Address",
+  "sustitulo2": "Phone",
+  "sustitulo3": "Kindergarten & Primary School Email",
+  "sustitulo4": "Secondary School Email"
+},
+"galeria": {
+  "titulo": "GALLERY",
+  "descripcion": "Discover some moments from the institutional life of Brighton School."
+}
+}

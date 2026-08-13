@@ -1,0 +1,199 @@
+
+.history {
+  padding: 3rem 0;
+  display: flex;
+  /*flex-direction: column;
+  margin-top: 50px;*/
+  justify-content: center;
+}
+
+.history-content{
+  width: 80%;
+}
+
+.history-top{/*
+  justify-content:space-between;*/
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  
+}
+
+
+.history-text {
+  flex: 1;
+}
+
+.history-text h1 {
+  font-size: 40px;
+  color:var(--navy);
+  margin-bottom: 20px;
+  position: relative;
+  
+}
+
+/* Línea decorativa debajo del título */
+.history-text h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color:var(--gold); 
+ 
+}
+
+.history-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  padding: 10px 0px;
+  color:var(--text);
+  text-align:justify;
+}
+
+.history-image img{
+  border-radius: 10px;
+  
+}
+
+
+
+.history-links{
+  margin-top:40px;
+  display:flex;
+  justify-content: space-between;
+  padding: 3rem;
+  
+
+}
+
+.history-card{
+  display:flex;
+  align-items:center;
+  padding:20px 30px;
+  text-decoration:none;
+  background:var(--navy);
+  border-left:6px solid var(--gold);
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+  transition:.3s;
+}
+
+.history-card:hover{
+  transform:translateX(8px);
+  box-shadow:0 15px 30px rgba(0,0,0,.12);
+}
+
+.history-card h3{
+  color:var(--white);
+  font-size:22px;
+
+}
+
+.history-card p{
+  color:var(--gold);
+}
+
+.history-card i{
+  font-size:28px;
+  font-weight: 700;
+  color:var(--gold);
+  padding:10px;
+
+}
+
+
+
+
+
+@media (max-width: 992px){
+
+    .history-content{
+        width:90%;
+    }
+
+    .history-top{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .history-text h1{
+        font-size:36px;
+    }
+
+    .history-text h1::after{
+        margin:12px auto 0;
+    }
+
+    .history-text p{
+        text-align:center;
+        font-size:17px;
+    }
+
+    .history-image{
+        display:flex;
+        justify-content:center;
+    }
+
+    .history-image img{
+        width:100%;
+        max-width:450px;
+    }
+
+    .history-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    .history-card{
+        width:320px;
+    }
+
+}
+
+
+
+
+@media (max-width: 600px){
+
+    .history-content{
+        width:95%;
+    }
+
+    .history-text h1{
+        font-size:20px;
+    }
+
+    .history-text p{
+        font-size:12px;
+        line-height:1.7;
+    }
+
+    .history-image img{
+        width:100%;
+    }
+
+    .history-links{
+        flex-direction:column;
+        align-items:center;
+        gap:18px;
+    }
+
+    .history-card{
+        width:100%;
+        padding:18px 20px;
+    }
+
+    .history-card h3{
+        font-size:14px;
+    }
+
+    .history-card p{
+        font-size:10px;
+    }
+
+    .history-card i{
+        font-size:24px;
+    }
+
+}

@@ -1,0 +1,13 @@
+:root{
+    /* Colores */
+    --navy: #0F2D5C;
+    --gold: #C9A227;
+    --white: #FFFFFF;
+    --light-gray: #F5F5F5;
+    --text: #333333;
+
+    /* Tipografías */
+    --font-title: "Playfair Display", serif;
+    --font-text: "Poppins", sans-serif;
+
+}
