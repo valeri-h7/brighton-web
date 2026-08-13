@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from "react";
-import "./Hero.css";
+import "./hero.css";
 import { useTranslation } from "react-i18next";
 import img1 from "../../assets/images/back-img-1.jfif";
 import img2 from "../../assets/images/back-img-2.jfif";
